@@ -3,9 +3,12 @@ interface Props {
   clickOnCountry: React.MouseEventHandler;
 }
 
-const Country: React.FC<Props> = ({name}) => {
+const Country: React.FC<Props> = ({name, clickOnCountry}) => {
   return (
-    <div className="country p-2 fw-bold border-1 border-bottom">{name}</div>
+    <div
+      className="country p-2 fw-bold border-1 border-bottom"
+      onClick={clickOnCountry}
+    >{name}</div>
   );
 };
 
