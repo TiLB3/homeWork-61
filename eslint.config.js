@@ -22,7 +22,6 @@ export default defineConfig([
     rules: {
       quotes: ['error', 'single'],
       semi: ['error', 'always'],
-      'object-curly-spacing': ['error', 'always'],
       ...reactHooks.configs.recommended.rules,
       'react-refresh/only-export-components': [
         'warn',
