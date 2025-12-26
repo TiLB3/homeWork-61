@@ -1,5 +1,6 @@
 import Country from './Country/Country.tsx';
 import Spinner from '../UI/Spinner/Spinner.tsx';
+import type {ICountry} from '../../types';
 
 interface Props {
   countries: ICountry[];

@@ -2,6 +2,9 @@ import './App.css';
 import {useCallback, useEffect, useState} from 'react';
 import Countries from './components/Countries/Countries.tsx';
 import {axiosAPI} from './axiosAPI.ts';
+import CountryDetailInfo
+  from './components/CountryDetailInfo/CountryDetailInfo.tsx';
+import type {ICountry} from './types';
 
 const App = () => {
   const [countries, setCountries] = useState<ICountry[]>([]);
@@ -45,7 +48,7 @@ const App = () => {
             clickOnCountry={clickOnCountry}
           />
 
-          <div className="w-75 p-5 pe-0">Информация</div>
+          <CountryDetailInfo countryAlphaCode={countryAlphaCode}/>
         </div>
       </div>
     </>
